@@ -4,11 +4,9 @@ categories:
   - AI技术
   - AI工具
 tags:
-  - AI
-  - 人工智能
-  - AI工具
-  - AI教程
-keywords: AI, 人工智能, AI工具, AI教程, AI应用
+  - AI编程CLI工具
+  - ClaudeCode
+keywords: 编程CLI工具, ClaudeCode, AI工具, AI应用
 description: 本文介绍AI编程CLI工具相关内容。
 sticky: false
 mermaid: false

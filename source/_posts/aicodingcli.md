@@ -22,6 +22,12 @@ topic: aicodingcli
 
 [国内IDE对比Cursor功能差异](https://justalong.github.io/2025/08/02/%E5%9B%BD%E5%86%85IDE%E5%AF%B9%E6%AF%94Cursor%E5%8A%9F%E8%83%BD%E5%B7%AE%E5%BC%82/)
 
+[国外IDE对比Cursor功能差异](https://justalong.github.io/2025/08/02/cursor%E5%AF%B9%E6%AF%94%E5%9B%BD%E5%A4%96IDE%E5%8A%9F%E8%83%BD/)
+
 ### AI工具CLI介绍
 
 [AI编程CLI工具](https://justalong.github.io/2025/08/02/AI%E7%BC%96%E7%A8%8BCLI%E5%B7%A5%E5%85%B7/)
+
+### AI插件工具介绍
+
+[AI插件工具介绍和IDE/CLI对比](https://justalong.github.io/2025/08/02/AI%E7%BC%96%E7%A8%8B%E5%B7%A5%E5%85%B7%E6%8F%92%E4%BB%B6/)
