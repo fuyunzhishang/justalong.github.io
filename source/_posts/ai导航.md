@@ -756,6 +756,12 @@ breadcrumb:
 ### AI图像
 
 
+ - PixMind Nano Banana Pro
+     - 可用性-是；月访问-待统计
+     - https://pixmind.io/ai-image/nano-banana-pro
+     - 多模型 AI 图像生成与编辑，支持可读文字、多参考图合成和自然语言局部编辑
+
+
  - Bing Image Creator
      - 可用性-是；月访问-14.2亿
      - https://www.bing.com/images/create
